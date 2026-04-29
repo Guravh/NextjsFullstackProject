@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+body {
+  background-color: #ededed;
+}
+.hero {
+  background-image: url("../public/assets/Hero-image.avif");
+  background-size: 100%;
+  background-repeat: no-repeat;
+  height: 40rem;
+}
+.mobile-deals {
+  background-image: url("../public/assets/Mobile-deals.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  height: 32rem;
+  width: 45%;
+}
+.headphones-deals {
+  background-image: url("../public/assets/Headphones-deals.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  height: 32rem;
+  width: 45%;
+}
+.cat-image-1 {
+  background-image: url("../public/assets/Card-img-1.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-2 {
+  background-image: url("../public/assets/Card-img-2.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-3 {
+  background-image: url("../public/assets/Card-img-3.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-4 {
+  background-image: url("../public/assets/Card-img-4.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-5 {
+  background-image: url("../public/assets/Card-img-5.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-6 {
+  background-image: url("../public/assets/Card-img-6.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-7 {
+  background-image: url("../public/assets/Card-img-7.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-8 {
+  background-image: url("../public/assets/Card-img-8.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-9 {
+  background-image: url("../public/assets/Card-img-9.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.cat-image-10 {
+  background-image: url("../public/assets/Card-img-10.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 17rem;
+}
+.best-price-image {
+  background-image: url("../public/assets/Best-price.avif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  clip-path: polygon(0 0, 90% 0, 100% 100%, 85% 100%, 0 100%);
+  height: 30rem;
+  width: 80%;
+}
